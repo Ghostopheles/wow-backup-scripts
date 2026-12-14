@@ -12,7 +12,7 @@ The `WTF` folder is where WoW keeps your keybinds, macros, UI layout, chat setti
 Open **PowerShell** and run:
 
 ```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/Ghostopheles/wow-backup-scripts/backup-wtf.ps1)))
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/Ghostopheles/wow-backup-scripts/refs/heads/master/backup-wtf.ps1)))
 ```
 
 ### macOS, Linux, or Git Bash (🤓) on Windows
@@ -20,7 +20,7 @@ Open **PowerShell** and run:
 Open a terminal and paste:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Ghostopheles/wow-backup-scripts/backup-wtf.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Ghostopheles/wow-backup-scripts/refs/heads/master/backup-wtf.sh | bash
 ```
 
 ## Parameters
@@ -35,13 +35,13 @@ curl -fsSL https://raw.githubusercontent.com/Ghostopheles/wow-backup-scripts/bac
 **Windows example:** back up everything to `D:\WoW Backups` without any questions:
 
 ```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/Ghostopheles/wow-backup-scripts/backup-wtf.ps1))) -All -Destination "D:\WoW Backups"
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/Ghostopheles/wow-backup-scripts/refs/heads/master/backup-wtf.ps1))) -All -Destination "D:\WoW Backups"
 ```
 
 **macOS / Linux example:** back up only Retail to `~/WoW-Backups`:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Ghostopheles/wow-backup-scripts/backup-wtf.sh | bash -s -- --flavors retail --destination ~/WoW-Backups
+curl -fsSL https://raw.githubusercontent.com/Ghostopheles/wow-backup-scripts/refs/heads/master/backup-wtf.sh | bash -s -- --flavors retail --destination ~/WoW-Backups
 ```
 
 ## Running a downloaded copy
